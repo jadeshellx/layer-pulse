@@ -1,2 +1,5 @@
 # layer-pulse
-Lightweight Rust utilities and helpers (layer-pulse)
+
+Lightweight `Rust` utilities maintained by @jadeshellx.
+
+- Focus: Backend glue for design teams.
